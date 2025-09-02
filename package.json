@@ -1,0 +1,17 @@
+{
+  "private": true,
+  "name": "",
+  "description": "",
+  "scripts": {
+    "prerender": "node prerender/prerender.mjs",
+    "prerender:prod": "node prerender/prerender.mjs --prod"
+  },
+  "devDependencies": {
+    "picocolors": "^1.1.1",
+    "playwright": "^1.39.0",
+    "serve-handler": "^6.1.6"
+  },
+  "volta": {
+    "node": "22.19.0"
+  }
+}
